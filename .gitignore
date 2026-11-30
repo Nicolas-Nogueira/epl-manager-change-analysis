@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# macOS
+.DS_Store
+
+# soccerdata scrape cache (lock files, cached pages)
+downloaded_files/
+
+# Regenerated outputs; keep the folder via .gitkeep
+data/processed/*
+!data/processed/.gitkeep
