@@ -1,0 +1,433 @@
+club,manager_name,appointed_date,departure_date,role
+Arsenal,Arsène Wenger,1996-10-01,2018-05-13,Permanent
+Arsenal,Unai Emery,2018-05-23,2019-11-29,Permanent
+Arsenal,Freddie Ljungberg,2019-11-29,2019-12-21,Caretaker
+Arsenal,Mikel Arteta,2019-12-22,N/A,Permanent
+Aston Villa,John Gregory,1998-02-25,2002-01-24,Permanent
+Aston Villa,John Deehan,2002-01-24,2002-02-05,Caretaker
+Aston Villa,Stuart Gray,2002-01-24,2002-02-05,Caretaker
+Aston Villa,Graham Taylor,2002-02-05,2003-05-14,Permanent
+Aston Villa,David O'Leary,2003-05-20,2006-07-19,Permanent
+Aston Villa,Martin O'Neill,2006-08-05,2010-08-09,Permanent
+Aston Villa,Kevin MacDonald,2010-08-09,2010-09-08,Caretaker
+Aston Villa,Gérard Houllier,2010-09-08,2011-06-01,Permanent
+Aston Villa,Gary McAllister,2011-04-23,2011-05-22,Caretaker
+Aston Villa,Alex McLeish,2011-06-17,2012-05-14,Permanent
+Aston Villa,Paul Lambert,2012-06-02,2015-02-11,Permanent
+Aston Villa,Scott Marshall,2015-02-11,2015-02-14,Caretaker
+Aston Villa,Tim Sherwood,2015-02-14,2015-10-25,Permanent
+Aston Villa,Kevin MacDonald,2015-10-25,2015-11-02,Caretaker
+Aston Villa,Rémi Garde,2015-11-02,2016-03-29,Permanent
+Aston Villa,Eric Black,2016-03-30,2016-06-02,Caretaker
+Aston Villa,Dean Smith,2018-10-10,2021-11-07,Permanent
+Aston Villa,Steven Gerrard,2021-11-11,2022-10-20,Permanent
+Aston Villa,Aaron Danks,2022-10-21,2022-10-31,Caretaker
+Aston Villa,Unai Emery,2022-10-24,N/A,Permanent
+Birmingham City,Steve Bruce,2001-12-12,2007-11-23,Permanent
+Birmingham City,Eric Black,2007-11-23,2007-11-27,Caretaker
+Birmingham City,Alex McLeish,2007-11-28,2011-06-12,Permanent
+Blackburn Rovers,Graeme Souness,2000-03-14,2004-09-06,Permanent
+Blackburn Rovers,Mark Hughes,2004-09-15,2008-06-03,Permanent
+Blackburn Rovers,Paul Ince,2008-06-22,2008-12-16,Permanent
+Blackburn Rovers,Sam Allardyce,2008-12-17,2010-12-13,Permanent
+Blackburn Rovers,Steve Kean,2010-12-13,2012-09-28,Permanent
+Blackpool,Ian Holloway,2009-05-21,2012-11-03,Permanent
+Bolton Wanderers,Sam Allardyce,1999-10-19,2007-04-29,Permanent
+Bolton Wanderers,Sammy Lee,2007-04-30,2007-10-07,Permanent
+Bolton Wanderers,Archie Knox,2007-10-17,2007-10-25,Caretaker
+Bolton Wanderers,Gary Megson,2007-10-25,2009-12-30,Permanent
+Bolton Wanderers,Chris Evans,2009-12-30,2010-01-08,Caretaker
+Bolton Wanderers,Steve Wigley,2009-12-30,2010-01-08,Caretaker
+Bolton Wanderers,Owen Coyle,2010-01-08,2012-10-09,Permanent
+Bournemouth,Eddie Howe,2012-10-12,2020-08-01,Permanent
+Bournemouth,Scott Parker,2021-06-28,2022-08-30,Permanent
+Bournemouth,Gary O'Neil,2022-08-30,2023-06-19,Caretaker → permanent
+Bournemouth,Andoni Iraola,2023-06-19,2026-05-24,Permanent
+Bournemouth,Marco Rose,2026-06-01,N/A,Permanent
+Bradford City,Chris Hutchings,2000-06-18,2000-11-06,Permanent
+Bradford City,Stuart McCall,2000-11-06,2000-11-20,Caretaker
+Bradford City,Jim Jefferies,2000-11-20,2001-12-24,Permanent
+Brentford,Thomas Frank,2018-10-16,2025-06-12,Permanent
+Brentford,Keith Andrews,2025-06-27,N/A,Permanent
+Brighton & Hove Albion,Chris Hughton,2014-12-31,2019-05-13,Permanent
+Brighton & Hove Albion,Graham Potter,2019-05-20,2022-09-08,Permanent
+Brighton & Hove Albion,Andrew Crofts,2022-09-08,2022-09-18,Interim
+Brighton & Hove Albion,Roberto De Zerbi,2022-09-18,2024-05-19,Permanent
+Brighton & Hove Albion,Fabian Hürzeler,2024-07-02,N/A,Permanent
+Burnley,Owen Coyle,2007-11-27,2010-01-05,Permanent
+Burnley,Brian Laws,2010-01-13,2010-12-29,Permanent
+Burnley,Sean Dyche,2012-10-30,2022-04-15,Permanent
+Burnley,Mike Jackson,2022-04-15,2022-05-22,Caretaker
+Burnley,Vincent Kompany,2022-06-14,2024-05-29,Permanent
+Burnley,Scott Parker,2024-07-05,2026-04-30,Permanent
+Burnley,Mike Jackson,2026-04-30,2026-05-24,Caretaker
+Cardiff City,Malky Mackay,2011-06-17,2013-12-27,Permanent
+Cardiff City,David Kerslake,2013-12-27,2014-01-02,Caretaker
+Cardiff City,Ole Gunnar Solskjær,2014-01-02,2014-09-18,Permanent
+Cardiff City,Neil Warnock,2016-10-05,2019-11-11,Permanent
+Charlton Athletic,Alan Curbishley,1991-07-24,2006-05-08,Permanent
+Charlton Athletic,Iain Dowie,2006-05-30,2006-11-13,Permanent
+Charlton Athletic,Les Reed,2006-11-14,2006-12-24,Permanent
+Charlton Athletic,Alan Pardew,2006-12-24,2008-11-22,Permanent
+Chelsea,Gianluca Vialli,1998-02-12,2000-09-12,Permanent
+Chelsea,Graham Rix,2000-09-13,2000-09-17,Caretaker
+Chelsea,Ray Wilkins,2000-09-13,2000-09-17,Caretaker
+Chelsea,Claudio Ranieri,2000-09-18,2004-05-31,Permanent
+Chelsea,José Mourinho,2004-06-02,2007-09-20,Permanent
+Chelsea,Avram Grant,2007-09-20,2008-05-24,Permanent
+Chelsea,Luiz Felipe Scolari,2008-07-01,2009-02-09,Permanent
+Chelsea,Ray Wilkins,2009-02-09,2009-02-16,Caretaker
+Chelsea,Guus Hiddink,2009-02-16,2009-05-31,Caretaker
+Chelsea,Carlo Ancelotti,2009-07-01,2011-05-22,Permanent
+Chelsea,André Villas-Boas,2011-06-22,2012-03-04,Permanent
+Chelsea,Roberto Di Matteo,2012-03-04,2012-11-21,Permanent
+Chelsea,Rafael Benítez,2012-11-21,2013-05-27,Caretaker
+Chelsea,José Mourinho,2013-06-03,2015-12-17,Permanent
+Chelsea,Steve Holland,2015-12-17,2015-12-19,Caretaker
+Chelsea,Guus Hiddink,2015-12-19,2016-05-15,Caretaker
+Chelsea,Antonio Conte,2016-07-03,2018-07-13,Permanent
+Chelsea,Maurizio Sarri,2018-07-14,2019-06-16,Permanent
+Chelsea,Frank Lampard,2019-07-04,2021-01-25,Permanent
+Chelsea,Thomas Tuchel,2021-01-26,2022-09-07,Permanent
+Chelsea,Graham Potter,2022-09-08,2023-04-02,Permanent
+Chelsea,Bruno Saltor,2023-04-02,2023-04-06,Caretaker
+Chelsea,Frank Lampard,2023-04-06,2023-05-28,Caretaker
+Chelsea,Mauricio Pochettino,2023-07-01,2024-05-21,Permanent
+Chelsea,Enzo Maresca,2024-07-01,2026-01-01,Permanent
+Chelsea,Calum McFarlane,2026-01-01,2026-01-08,Caretaker
+Chelsea,Liam Rosenior,2026-01-08,2026-04-22,Permanent
+Chelsea,Calum McFarlane,2026-04-22,2026-06-01,Caretaker
+Chelsea,Xabi Alonso,2026-07-01,N/A,Permanent
+Coventry City,Gordon Strachan,1996-11-05,2001-09-10,Permanent
+Coventry City,Frank Lampard,2024-11-28,N/A,Permanent
+Crystal Palace,Iain Dowie,2003-12-22,2006-05-22,Permanent
+Crystal Palace,Ian Holloway,2012-11-03,2013-10-23,Permanent
+Crystal Palace,Keith Millen,2013-10-23,2013-11-23,Caretaker
+Crystal Palace,Tony Pulis,2013-11-23,2014-08-14,Permanent
+Crystal Palace,Keith Millen,2014-08-14,2014-08-27,Caretaker
+Crystal Palace,Neil Warnock,2014-08-27,2014-12-27,Permanent
+Crystal Palace,Keith Millen,2014-12-27,2015-01-02,Caretaker
+Crystal Palace,Alan Pardew,2015-01-02,2016-12-22,Permanent
+Crystal Palace,Sam Allardyce,2016-12-23,2017-05-23,Permanent
+Crystal Palace,Frank de Boer,2017-06-26,2017-09-11,Permanent
+Crystal Palace,Roy Hodgson,2017-09-12,2021-05-24,Permanent
+Crystal Palace,Patrick Vieira,2021-07-04,2023-03-17,Permanent
+Crystal Palace,Paddy McCarthy,2023-03-17,2023-03-21,Caretaker
+Crystal Palace,Roy Hodgson,2023-03-21,2024-02-19,Permanent
+Crystal Palace,Oliver Glasner,2024-02-19,2026-05-27,Permanent
+Crystal Palace,Paddy McCarthy,2024-02-19,2024-02-19,Caretaker
+Crystal Palace,Pierre Sage,2026-06-15,2026-11-12,Permanent
+Derby County,Jim Smith,1995-06-15,2001-10-07,Permanent
+Derby County,Colin Todd,2001-10-08,2002-01-14,Permanent
+Derby County,Billy McEwan,2002-01-14,2002-01-30,Caretaker
+Derby County,John Gregory,2002-01-30,2003-03-21,Permanent
+Derby County,Billy Davies,2006-06-02,2007-11-26,Permanent
+Derby County,Paul Jewell,2007-11-28,2008-12-29,Permanent
+Everton,Walter Smith,1998-07-01,2002-03-13,Permanent
+Everton,David Moyes,2002-03-15,2013-06-01,Permanent
+Everton,Roberto Martínez,2013-06-05,2016-05-12,Permanent
+Everton,David Unsworth,2016-05-12,2016-06-14,Caretaker
+Everton,Ronald Koeman,2016-06-14,2017-10-23,Permanent
+Everton,David Unsworth,2017-10-23,2017-11-30,Caretaker
+Everton,Sam Allardyce,2017-11-30,2018-05-16,Permanent
+Everton,Marco Silva,2018-05-31,2019-12-05,Permanent
+Everton,Duncan Ferguson,2019-12-05,2019-12-21,Caretaker
+Everton,Carlo Ancelotti,2019-12-22,2021-06-01,Permanent
+Everton,Rafael Benítez,2021-06-30,2022-01-16,Permanent
+Everton,Duncan Ferguson,2022-01-18,2022-01-31,Caretaker
+Everton,Frank Lampard,2022-01-31,2023-01-23,Permanent
+Everton,Sean Dyche,2023-01-30,2025-01-09,Permanent
+Everton,Leighton Baines,2025-01-09,2025-01-11,Caretaker
+Everton,David Moyes,2025-01-11,N/A,Permanent
+Fulham,Jean Tigana,2000-07-01,2003-04-17,Permanent
+Fulham,Chris Coleman,2003-04-17,2007-04-11,Permanent
+Fulham,Lawrie Sanchez,2007-04-11,2007-12-21,Permanent
+Fulham,Ray Lewington,2007-12-21,2007-12-30,Caretaker
+Fulham,Roy Hodgson,2007-12-30,2010-06-30,Permanent
+Fulham,Ray Lewington,2010-07-01,2010-07-29,Caretaker
+Fulham,Mark Hughes,2010-07-29,2011-06-01,Permanent
+Fulham,Martin Jol,2011-06-07,2013-12-01,Permanent
+Fulham,René Meulensteen,2013-12-01,2014-02-14,Permanent
+Fulham,Felix Magath,2014-02-14,2014-09-18,Permanent
+Fulham,Slaviša Jokanović,2015-12-27,2018-11-14,Permanent
+Fulham,Claudio Ranieri,2018-11-14,2019-02-28,Permanent
+Fulham,Scott Parker,2019-02-28,2021-06-28,Caretaker → permanent
+Fulham,Marco Silva,2021-07-01,2026-06-02,Permanent
+Fulham,Álvaro Arbeloa,2026-07-07,N/A,Permanent
+Huddersfield Town,David Wagner,2015-11-09,2019-01-14,Permanent
+Huddersfield Town,Mark Hudson,2019-01-14,2019-01-21,Caretaker
+Huddersfield Town,Jan Siewert,2019-01-21,2019-08-16,Permanent
+Hull City,Phil Brown,2006-12-04,2010-03-15,Permanent
+Hull City,Brian Horton,2010-03-15,2010-03-17,Caretaker
+Hull City,Steve Parkin,2010-03-15,2010-03-17,Caretaker
+Hull City,Iain Dowie,2010-03-17,2010-05-09,Permanent
+Hull City,Steve Bruce,2012-06-08,2016-07-22,Permanent
+Hull City,Mike Phelan,2016-07-22,2017-01-03,Caretaker → permanent
+Hull City,Marco Silva,2017-01-05,2017-05-25,Permanent
+Hull City,Sergej Jakirović,2025-06-11,N/A,Permanent
+Ipswich Town,George Burley,1994-12-28,2002-10-11,Permanent
+Ipswich Town,Kieran McKenna,2021-12-16,2026-06-10,Permanent
+Ipswich Town,Gary O'Neil,2026-06-23,N/A,Permanent
+Leeds United,David O'Leary,1998-10-01,2002-06-27,Permanent
+Leeds United,Terry Venables,2002-07-08,2003-03-21,Permanent
+Leeds United,Peter Reid,2003-03-21,2003-11-10,Permanent
+Leeds United,Eddie Gray,2003-11-10,2004-05-21,Caretaker
+Leeds United,Marcelo Bielsa,2018-06-15,2022-02-27,Permanent
+Leeds United,Jesse Marsch,2022-02-28,2023-02-06,Permanent
+Leeds United,Michael Skubala,2023-02-06,2023-02-21,Caretaker
+Leeds United,Javi Gracia,2023-02-21,2023-05-03,Permanent
+Leeds United,Sam Allardyce,2023-05-03,2023-06-02,Permanent
+Leeds United,Daniel Farke,2023-07-04,N/A,Permanent
+Leicester City,Peter Taylor,2000-06-12,2001-09-30,Permanent
+Leicester City,Dave Bassett,2001-10-10,2002-04-06,Permanent
+Leicester City,Micky Adams,2002-04-07,2004-10-11,Permanent
+Leicester City,Nigel Pearson,2011-11-15,2015-06-30,Permanent
+Leicester City,Claudio Ranieri,2015-07-13,2017-02-23,Permanent
+Leicester City,Craig Shakespeare,2017-02-23,2017-10-17,Caretaker → permanent
+Leicester City,Michael Appleton,2017-10-17,2017-10-25,Caretaker
+Leicester City,Claude Puel,2017-10-25,2019-02-24,Permanent
+Leicester City,Adam Sadler,2019-02-24,2019-02-26,Caretaker
+Leicester City,Mike Stowell,2019-02-24,2019-02-26,Caretaker
+Leicester City,Brendan Rodgers,2019-02-27,2023-04-02,Permanent
+Leicester City,Adam Sadler,2023-04-02,2023-04-10,Caretaker
+Leicester City,Mike Stowell,2023-04-02,2023-04-10,Caretaker
+Leicester City,Dean Smith,2023-04-10,2023-06-16,Permanent
+Leicester City,Steve Cooper,2024-06-20,2024-11-24,Permanent
+Leicester City,Ben Dawson,2024-11-24,2024-12-01,Caretaker
+Leicester City,Ruud van Nistelrooy,2024-12-01,2025-06-27,Permanent
+Liverpool,Gérard Houllier,1998-07-01,2001-10-14,Permanent
+Liverpool,Phil Thompson,2001-10-14,2002-03-16,Caretaker
+Liverpool,Gérard Houllier,2002-03-17,2004-05-24,Permanent
+Liverpool,Rafael Benítez,2004-06-16,2010-06-03,Permanent
+Liverpool,Roy Hodgson,2010-07-01,2011-01-08,Permanent
+Liverpool,Kenny Dalglish,2011-01-08,2012-05-16,Permanent
+Liverpool,Brendan Rodgers,2012-06-01,2015-10-04,Permanent
+Liverpool,Jürgen Klopp,2015-10-08,2024-05-19,Permanent
+Liverpool,Arne Slot,2024-06-01,2026-05-30,Permanent
+Liverpool,Andoni Iraola,2026-06-04,N/A,Permanent
+Luton Town,Rob Edwards,2022-11-17,2025-01-09,Permanent
+Manchester City,Joe Royle,1998-02-18,2001-05-21,Permanent
+Manchester City,Kevin Keegan,2001-05-24,2005-03-11,Permanent
+Manchester City,Stuart Pearce,2005-03-21,2007-05-14,Permanent
+Manchester City,Sven-Göran Eriksson,2007-07-06,2008-06-02,Permanent
+Manchester City,Mark Hughes,2008-06-04,2009-12-19,Permanent
+Manchester City,Roberto Mancini,2009-12-19,2013-05-13,Permanent
+Manchester City,Brian Kidd,2013-05-13,2013-06-14,Caretaker
+Manchester City,Manuel Pellegrini,2013-06-14,2016-06-30,Permanent
+Manchester City,Pep Guardiola,2016-07-01,2026-05-24,Permanent
+Manchester City,Enzo Maresca,2026-06-29,N/A,Permanent
+Manchester United,Alex Ferguson,1986-11-06,2013-06-01,Permanent
+Manchester United,David Moyes,2013-07-01,2014-04-22,Permanent
+Manchester United,Ryan Giggs,2014-04-22,2014-05-11,Caretaker
+Manchester United,Louis van Gaal,2014-07-14,2016-05-23,Permanent
+Manchester United,José Mourinho,2016-05-27,2018-12-18,Permanent
+Manchester United,Ole Gunnar Solskjær,2018-12-19,2021-11-21,Caretaker → permanent
+Manchester United,Michael Carrick,2021-11-21,2021-12-02,Caretaker
+Manchester United,Ralf Rangnick,2021-12-03,2022-05-22,Caretaker
+Manchester United,Erik ten Hag,2022-06-01,2024-10-28,Permanent
+Manchester United,Ruud van Nistelrooy,2024-10-28,2024-11-11,Caretaker
+Manchester United,Ruben Amorim,2024-11-11,2026-01-05,Permanent
+Manchester United,Darren Fletcher,2026-01-05,2026-01-13,Caretaker
+Manchester United,Michael Carrick,2026-01-13,2026-11-12,Permanent
+Middlesbrough,Bryan Robson,1994-05-31,2000-12-06,Permanent
+Middlesbrough,Terry Venables,2000-12-06,2001-06-12,Permanent
+Middlesbrough,Steve McClaren,2001-06-12,2006-05-11,Permanent
+Middlesbrough,Gareth Southgate,2006-06-07,2009-10-20,Permanent
+Middlesbrough,Aitor Karanka,2013-11-13,2017-03-16,Permanent
+Middlesbrough,Steve Agnew,2017-03-16,2017-06-09,Caretaker
+Newcastle United,Bobby Robson,1999-09-02,2004-08-30,Permanent
+Newcastle United,John Carver,2004-09-11,2004-09-13,Caretaker
+Newcastle United,Graeme Souness,2004-09-13,2006-02-02,Permanent
+Newcastle United,Glenn Roeder,2006-02-02,2007-05-06,Permanent
+Newcastle United,Nigel Pearson,2007-05-06,2007-05-15,Caretaker
+Newcastle United,Sam Allardyce,2007-05-15,2008-01-09,Permanent
+Newcastle United,Nigel Pearson,2008-01-09,2008-01-16,Caretaker
+Newcastle United,Kevin Keegan,2008-01-16,2008-09-04,Permanent
+Newcastle United,Chris Hughton,2008-09-08,2008-09-28,Caretaker
+Newcastle United,Joe Kinnear,2008-09-29,2009-04-01,Permanent
+Newcastle United,Alan Shearer,2009-04-01,2009-05-24,Permanent
+Newcastle United,Chris Hughton,2009-06-01,2010-12-06,Permanent
+Newcastle United,Alan Pardew,2010-12-09,2015-01-02,Permanent
+Newcastle United,John Carver,2015-01-02,2015-06-10,Caretaker → permanent
+Newcastle United,Steve McClaren,2015-06-10,2016-03-11,Permanent
+Newcastle United,Rafael Benítez,2016-03-11,2019-06-30,Permanent
+Newcastle United,Steve Bruce,2019-07-17,2021-10-20,Permanent
+Newcastle United,Graeme Jones,2021-10-20,2021-11-08,Caretaker
+Newcastle United,Eddie Howe,2021-11-08,2026-07-30,Permanent
+Newcastle United,Matthias Jaissle,2026-08-05,N/A,Permanent
+Norwich City,Nigel Worthington,2000-12-04,2006-10-02,Permanent
+Norwich City,Paul Lambert,2009-08-18,2012-06-02,Permanent
+Norwich City,Chris Hughton,2012-06-07,2014-04-06,Permanent
+Norwich City,Neil Adams,2014-04-06,2015-01-05,Permanent
+Norwich City,Alex Neil,2015-01-09,2017-03-10,Permanent
+Norwich City,Daniel Farke,2017-05-25,2021-11-06,Permanent
+Norwich City,Dean Smith,2021-11-15,2022-12-27,Permanent
+Nottingham Forest,Steve Cooper,2021-09-21,2023-12-19,Permanent
+Nottingham Forest,Nuno Espírito Santo,2023-12-20,2025-09-09,Permanent
+Nottingham Forest,Ange Postecoglou,2025-09-09,2025-10-18,Permanent
+Nottingham Forest,Sean Dyche,2025-10-21,2026-02-12,Permanent
+Nottingham Forest,Vítor Pereira,2026-02-15,2026-07-02,Permanent
+Nottingham Forest,Oliver Glasner,2026-07-06,N/A,Permanent
+Portsmouth,Harry Redknapp,2002-03-25,2004-11-24,Permanent
+Portsmouth,Velimir Zajec,2004-12-24,2005-04-07,Permanent
+Portsmouth,Alain Perrin,2005-04-07,2005-11-24,Permanent
+Portsmouth,Joe Jordan,2005-11-24,2005-12-07,Caretaker
+Portsmouth,Harry Redknapp,2005-12-07,2008-10-25,Permanent
+Portsmouth,Joe Jordan,2008-10-25,2008-10-28,Caretaker
+Portsmouth,Tony Adams,2008-10-25,2009-02-09,Permanent
+Portsmouth,Paul Hart,2009-02-09,2009-11-24,Permanent
+Portsmouth,Avram Grant,2009-11-26,2010-05-21,Permanent
+Queens Park Rangers,Neil Warnock,2010-03-01,2012-01-08,Permanent
+Queens Park Rangers,Mark Hughes,2012-01-10,2012-11-23,Permanent
+Queens Park Rangers,Mark Bowen,2012-11-23,2012-11-24,Caretaker
+Queens Park Rangers,Harry Redknapp,2012-11-24,2015-02-03,Permanent
+Queens Park Rangers,Chris Ramsey,2015-02-03,2015-11-04,Caretaker → permanent
+Queens Park Rangers,Kevin Bond,2015-02-03,2015-02-12,Caretaker
+Reading,Steve Coppell,2003-10-09,2009-05-12,Permanent
+Reading,Brian McDermott,2009-12-17,2013-03-11,Permanent
+Reading,Nigel Adkins,2013-03-26,2014-12-15,Permanent
+Sheffield United,Neil Warnock,1999-12-02,2007-05-16,Permanent
+Sheffield United,Chris Wilder,2016-05-12,2021-03-13,Permanent
+Sheffield United,Paul Heckingbottom,2021-03-13,2021-05-27,Caretaker
+Sheffield United,Paul Heckingbottom,2021-11-25,2023-12-05,Permanent
+Sheffield United,Chris Wilder,2023-12-05,2025-06-18,Permanent
+Southampton,Glenn Hoddle,2000-01-28,2001-03-28,Permanent
+Southampton,Stuart Gray,2001-03-30,2001-10-21,Permanent
+Southampton,Gordon Strachan,2001-10-22,2004-02-13,Permanent
+Southampton,Steve Wigley,2004-02-13,2004-03-04,Caretaker
+Southampton,Paul Sturrock,2004-03-04,2004-08-23,Permanent
+Southampton,Steve Wigley,2004-08-23,2004-12-10,Permanent
+Southampton,Harry Redknapp,2004-12-08,2005-12-02,Permanent
+Southampton,Nigel Adkins,2010-09-12,2013-01-18,Permanent
+Southampton,Mauricio Pochettino,2013-01-18,2014-05-27,Permanent
+Southampton,Ronald Koeman,2014-06-16,2016-06-14,Permanent
+Southampton,Claude Puel,2016-06-30,2017-06-14,Permanent
+Southampton,Mauricio Pellegrino,2017-06-23,2018-03-12,Permanent
+Southampton,Mark Hughes,2018-03-14,2018-12-03,Permanent
+Southampton,Kelvin Davis,2018-12-03,2018-12-05,Caretaker
+Southampton,Ralph Hasenhüttl,2018-12-06,2022-11-07,Permanent
+Southampton,Rubén Sellés,2022-11-07,2022-11-10,Caretaker
+Southampton,Nathan Jones,2022-11-10,2023-02-12,Permanent
+Southampton,Rubén Sellés,2023-02-12,2023-05-28,Caretaker → permanent
+Southampton,Russell Martin,2023-06-21,2024-12-15,Permanent
+Southampton,Simon Rusk,2024-12-15,2024-12-23,Caretaker
+Southampton,Ivan Jurić,2024-12-23,2025-04-07,Permanent
+Southampton,Simon Rusk,2025-04-07,2025-05-25,Caretaker
+Stoke City,Tony Pulis,2006-06-15,2013-05-21,Permanent
+Stoke City,Mark Hughes,2013-05-30,2018-01-06,Permanent
+Stoke City,Eddie Niedzwiecki,2018-01-08,2018-01-15,Caretaker
+Stoke City,Paul Lambert,2018-01-15,2018-05-18,Permanent
+Sunderland,Peter Reid,1995-03-29,2002-10-07,Permanent
+Sunderland,Howard Wilkinson,2002-10-10,2003-03-10,Permanent
+Sunderland,Mick McCarthy,2003-03-12,2006-03-06,Permanent
+Sunderland,Kevin Ball,2006-03-07,2006-05-31,Caretaker
+Sunderland,Roy Keane,2006-08-30,2008-12-04,Permanent
+Sunderland,Ricky Sbragia,2008-12-04,2009-05-24,Permanent
+Sunderland,Steve Bruce,2009-06-03,2011-11-30,Permanent
+Sunderland,Martin O'Neill,2011-12-03,2013-03-30,Permanent
+Sunderland,Paolo Di Canio,2013-03-31,2013-09-22,Permanent
+Sunderland,Kevin Ball,2013-09-22,2013-10-08,Caretaker
+Sunderland,Gus Poyet,2013-10-08,2015-03-16,Permanent
+Sunderland,Dick Advocaat,2015-03-17,2015-10-04,Permanent
+Sunderland,Sam Allardyce,2015-10-09,2016-07-22,Permanent
+Sunderland,David Moyes,2016-07-23,2017-05-22,Permanent
+Sunderland,Régis Le Bris,2024-07-01,N/A,Permanent
+Swansea City,Brendan Rodgers,2010-07-16,2012-06-01,Permanent
+Swansea City,Michael Laudrup,2012-06-15,2014-02-04,Permanent
+Swansea City,Garry Monk,2014-02-04,2015-12-09,Permanent
+Swansea City,Alan Curtis,2015-12-09,2016-01-18,Caretaker
+Swansea City,Francesco Guidolin,2016-01-18,2016-10-03,Permanent
+Swansea City,Bob Bradley,2016-10-03,2016-12-27,Permanent
+Swansea City,Alan Curtis,2016-12-27,2017-01-03,Caretaker
+Swansea City,Paul Clement,2017-01-03,2017-12-20,Permanent
+Swansea City,Leon Britton,2017-12-20,2017-12-28,Caretaker
+Swansea City,Carlos Carvalhal,2017-12-28,2018-05-18,Permanent
+Tottenham Hotspur,George Graham,1998-10-05,2001-03-16,Permanent
+Tottenham Hotspur,David Pleat,2001-03-16,2001-04-02,Caretaker
+Tottenham Hotspur,Glenn Hoddle,2001-04-02,2003-09-21,Permanent
+Tottenham Hotspur,David Pleat,2003-09-21,2004-06-03,Caretaker
+Tottenham Hotspur,Jacques Santini,2004-06-03,2004-11-05,Permanent
+Tottenham Hotspur,Martin Jol,2004-11-05,2007-10-25,Permanent
+Tottenham Hotspur,Alex Inglethorpe,2007-10-25,2007-10-29,Caretaker
+Tottenham Hotspur,Clive Allen,2007-10-25,2007-10-29,Caretaker
+Tottenham Hotspur,Juande Ramos,2007-10-27,2008-10-25,Permanent
+Tottenham Hotspur,Clive Allen,2008-10-25,2008-10-26,Caretaker
+Tottenham Hotspur,Harry Redknapp,2008-10-26,2012-06-13,Permanent
+Tottenham Hotspur,André Villas-Boas,2012-07-06,2013-12-16,Permanent
+Tottenham Hotspur,Tim Sherwood,2013-12-16,2014-05-13,Permanent
+Tottenham Hotspur,Mauricio Pochettino,2014-05-27,2019-11-19,Permanent
+Tottenham Hotspur,José Mourinho,2019-11-20,2021-04-19,Permanent
+Tottenham Hotspur,Ryan Mason,2021-04-19,2021-06-30,Caretaker
+Tottenham Hotspur,Nuno Espírito Santo,2021-06-30,2021-11-01,Permanent
+Tottenham Hotspur,Antonio Conte,2021-11-02,2023-03-26,Permanent
+Tottenham Hotspur,Cristian Stellini,2023-03-26,2023-04-24,Caretaker
+Tottenham Hotspur,Ryan Mason,2023-04-24,2023-05-28,Caretaker
+Tottenham Hotspur,Ange Postecoglou,2023-06-06,2025-06-06,Permanent
+Tottenham Hotspur,Thomas Frank,2025-06-12,2026-02-11,Permanent
+Tottenham Hotspur,Igor Tudor,2026-02-14,2026-03-29,Permanent
+Tottenham Hotspur,Roberto De Zerbi,2026-03-31,N/A,Permanent
+Watford,Graham Taylor,1996-02-21,2001-06-01,Permanent
+Watford,Aidy Boothroyd,2005-03-29,2008-11-03,Permanent
+Watford,Quique Sánchez Flores,2015-06-05,2016-05-15,Permanent
+Watford,Walter Mazzarri,2016-07-01,2017-05-21,Permanent
+Watford,Marco Silva,2017-05-27,2018-01-21,Permanent
+Watford,Javi Gracia,2018-01-21,2019-09-07,Permanent
+Watford,Quique Sánchez Flores,2019-09-07,2019-12-01,Permanent
+Watford,Hayden Mullins,2019-12-02,2019-12-07,Caretaker
+Watford,Nigel Pearson,2019-12-08,2020-07-19,Permanent
+Watford,Hayden Mullins,2020-07-19,2020-08-15,Caretaker
+Watford,Xisco Muñoz,2020-12-20,2021-10-03,Permanent
+Watford,Claudio Ranieri,2021-10-04,2022-01-24,Permanent
+Watford,Roy Hodgson,2022-01-25,2022-05-22,Permanent
+West Bromwich Albion,Gary Megson,2000-03-09,2004-10-26,Permanent
+West Bromwich Albion,Frank Burrows,2004-10-27,2004-11-08,Caretaker
+West Bromwich Albion,Bryan Robson,2004-11-09,2006-09-18,Permanent
+West Bromwich Albion,Tony Mowbray,2006-10-18,2009-06-16,Permanent
+West Bromwich Albion,Roberto Di Matteo,2009-06-30,2011-02-06,Permanent
+West Bromwich Albion,Michael Appleton,2011-02-06,2011-02-14,Caretaker
+West Bromwich Albion,Roy Hodgson,2011-02-14,2012-05-13,Permanent
+West Bromwich Albion,Steve Clarke,2012-06-08,2013-12-14,Permanent
+West Bromwich Albion,Keith Downing,2013-12-14,2014-01-09,Caretaker
+West Bromwich Albion,Pepe Mel,2014-01-09,2014-05-12,Permanent
+West Bromwich Albion,Alan Irvine,2014-06-14,2014-12-29,Permanent
+West Bromwich Albion,Rob Kelly,2014-12-29,2015-01-01,Caretaker
+West Bromwich Albion,Tony Pulis,2015-01-01,2017-11-20,Permanent
+West Bromwich Albion,Gary Megson,2017-11-20,2017-11-29,Caretaker
+West Bromwich Albion,Alan Pardew,2017-11-29,2018-04-02,Permanent
+West Bromwich Albion,Darren Moore,2018-04-02,2019-03-09,Caretaker → permanent
+West Bromwich Albion,Slaven Bilić,2019-06-13,2020-12-16,Permanent
+West Bromwich Albion,Sam Allardyce,2020-12-16,2021-05-23,Permanent
+West Ham United,Harry Redknapp,1994-08-10,2001-05-09,Permanent
+West Ham United,Glenn Roeder,2001-05-09,2003-04-24,Permanent
+West Ham United,Trevor Brooking,2003-04-24,2003-05-12,Caretaker
+West Ham United,Alan Pardew,2003-10-20,2006-12-11,Permanent
+West Ham United,Alan Curbishley,2006-12-13,2008-09-03,Permanent
+West Ham United,Kevin Keen,2008-09-03,2008-09-15,Caretaker
+West Ham United,Gianfranco Zola,2008-09-15,2010-05-11,Permanent
+West Ham United,Avram Grant,2010-06-03,2011-05-15,Permanent
+West Ham United,Kevin Keen,2011-05-15,2011-06-01,Caretaker
+West Ham United,Sam Allardyce,2011-06-01,2015-05-24,Permanent
+West Ham United,Slaven Bilić,2015-06-09,2017-11-06,Permanent
+West Ham United,David Moyes,2017-11-07,2018-05-16,Permanent
+West Ham United,Manuel Pellegrini,2018-05-22,2019-12-28,Permanent
+West Ham United,David Moyes,2019-12-29,2024-05-19,Permanent
+West Ham United,Julen Lopetegui,2024-07-01,2025-01-08,Permanent
+West Ham United,Graham Potter,2025-01-09,2025-09-27,Permanent
+West Ham United,Nuno Espírito Santo,2025-09-27,2026-11-03,Permanent
+Wigan Athletic,Paul Jewell,2001-06-12,2007-05-14,Permanent
+Wigan Athletic,Chris Hutchings,2007-05-14,2007-11-05,Permanent
+Wigan Athletic,Frank Barlow,2007-11-05,2007-11-26,Caretaker
+Wigan Athletic,Steve Bruce,2007-11-26,2009-06-03,Permanent
+Wigan Athletic,Roberto Martínez,2009-06-15,2013-05-28,Permanent
+Wimbledon,Terry Burton,2000-05-01,2002-04-25,Permanent
+Wolverhampton Wanderers,Dave Jones,2001-01-03,2004-11-11,Permanent
+Wolverhampton Wanderers,Mick McCarthy,2006-08-05,2012-02-14,Permanent
+Wolverhampton Wanderers,Terry Connor,2012-02-24,2012-06-30,Permanent
+Wolverhampton Wanderers,Nuno Espírito Santo,2017-05-31,2021-05-23,Permanent
+Wolverhampton Wanderers,Bruno Lage,2021-06-09,2022-10-02,Permanent
+Wolverhampton Wanderers,Steve Davis,2022-10-03,2022-11-13,Caretaker
+Wolverhampton Wanderers,Julen Lopetegui,2022-11-14,2023-08-08,Permanent
+Wolverhampton Wanderers,Gary O'Neil,2023-08-09,2024-12-15,Permanent
+Wolverhampton Wanderers,Vítor Pereira,2024-12-19,2025-11-02,Permanent
+Wolverhampton Wanderers,James Collins,2025-11-02,2025-11-12,Caretaker
+Wolverhampton Wanderers,Rob Edwards,2025-11-12,2026-06-11,Permanent
