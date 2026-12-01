@@ -1,4 +1,5 @@
 from bs4 import BeautifulSoup
+from config import PROCESSED
 import requests
 import pandas as pd
 
@@ -37,4 +38,5 @@ for club_info in soup.select("details.club-history-club"):
     })
 
 df = pd.DataFrame(rows)
-df.to_csv("managers_list.csv", index=False)
+PROCESSED.mkdir(parents=True, exist_ok=True)
+df.to_csv(PROCESSED / "managers_list.csv", index=False)

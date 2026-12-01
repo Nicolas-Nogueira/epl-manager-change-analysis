@@ -6,7 +6,7 @@ from config import PROCESSED, RAW, season_label, standardize_club
 
 
 RAW_FILE = RAW / "epl_club_season_totals.csv"
-OUT_FILE = PROCESSED / "epl_matches_clean.csv"
+OUT_FILE = PROCESSED / "epl_club_season_totals_clean.csv"
 
 STAT_NAMES = {
     "Pos": "position",
@@ -48,31 +48,51 @@ def main():
         records[column] = pd.to_numeric(records[column], errors="coerce")
 
     # Collapse identical copies, then flag clubs with competing totals.
-    keys = ["season", "team"]
-    records = records.drop_duplicates().sort_values(keys)
-    conflict = records.duplicated(keys, keep=False)
+        keys = ["season", "team"]
 
-    matches_played = records["wins"] + records["draws"] + records["losses"]
-    calculated_gd = records["goals_for"] - records["goals_against"]
+    # Give each club one record per match, then total its results.
+    home = raw[["Season", "HomeTeam", "HomeGoal", "AwayGoal"]].copy()
+    away = raw[["Season", "AwayTeam", "AwayGoal", "HomeGoal"]].copy()
+    home.columns = away.columns = ["season", "team", "goals_for", "goals_against"]
 
-    invalid = (
-        records.isna().any(axis=1)
-        | ~records["position"].between(1, 20)
-        | matches_played.ne(38)
-        | records["goal_difference"].ne(calculated_gd)
-    )
+    games = pd.concat([home, away], ignore_index=True)
+    games["team"] = games["team"].map(standardize_club)
+    games["season"] = (2000 + games["season"].str[:2].astype(int)).map(season_label)
 
-    needs_review = conflict | invalid
-    clean = records.loc[~needs_review]
-    review = records.loc[needs_review].copy()
-    review["conflicting_totals"] = conflict.loc[needs_review]
-    review["failed_validation"] = invalid.loc[needs_review]
+    games["wins"] = games["goals_for"] > games["goals_against"]
+    games["draws"] = games["goals_for"] == games["goals_against"]
+    games["losses"] = games["goals_for"] < games["goals_against"]
 
+    stats_to_check = ["wins", "draws", "losses", "goals_for", "goals_against"]
+    actual = games.groupby(keys, as_index=False)[stats_to_check].sum()
+    actual["goal_difference"] = actual["goals_for"] - actual["goals_against"]
+    stats_to_check.append("goal_difference")
+
+    # Keep only reported standings that agree with the match results.
+    clean = records.drop_duplicates().merge(actual, on=keys + stats_to_check)
+
+    # Resolve the two remaining disagreements using the final standings.
+    bolton = clean["season"].eq("2005-06") & clean["team"].eq("Bolton Wanderers")
+    everton = clean["season"].eq("2023-24") & clean["team"].eq("Everton")
+    clean = clean.loc[
+        (~bolton | clean["position"].eq(8))
+        & (~everton | clean["points"].eq(40))
+    ]
+
+    if (
+        len(clean) != 520
+        or not clean.groupby("season").size().eq(20).all()
+        or clean.duplicated(keys).any()
+        or clean.duplicated(["season", "position"]).any()
+        or not clean["position"].between(1, 20).all()
+    ):
+        raise ValueError("Expected 520 club-seasons with unique clubs and positions.")
+
+    columns = keys + list(STAT_NAMES.values())
+    clean = clean[columns].sort_values(["season", "position"])
     PROCESSED.mkdir(parents=True, exist_ok=True)
     clean.to_csv(OUT_FILE, index=False)
-
-    print(f"Club-seasons checked: {len(records[keys].drop_duplicates()):,}")
-    print(f"Clean Club-seasons: {len(clean):,}")
+    print(f"Clean club-seasons: {len(clean):,}")
 
 
 if __name__ == "__main__":

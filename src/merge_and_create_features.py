@@ -2,12 +2,13 @@
 
 import pandas as pd
 
-from config import PROCESSED, RELEGATION_POSITIONS, season_label, standardize_club
+from config import RAW, PROCESSED, RELEGATION_POSITIONS, season_label, standardize_club
 
 
-TOTALS_FILE = PROCESSED / "epl_club_season_totals.csv"
+TOTALS_FILE = PROCESSED / "epl_club_season_totals_clean.csv"
+RAW_TOTALS_FILE = RAW / "epl_club_season_totals.csv"
 MATCHES_FILE = PROCESSED / "epl_matches_clean.csv"
-MANAGERS_FILE = PROCESSED / "manager_data_2000_2026.csv"
+MANAGERS_FILE = PROCESSED / "managers_list.csv"
 OUT_FILE = PROCESSED / "model_dataset.csv"
 
 # 2019-20 finished on this date. Later matches belong to 2020-21.
@@ -52,15 +53,17 @@ def season_from_code(code: pd.Series) -> pd.Series:
 
 
 def load_standings(path) -> pd.DataFrame:
-    #One row per club-season from the final table stored on each home fixture.
-    raw = pd.read_csv(path, dtype={"Season": "string"})
-    columns = ["Season", "HomeTeam", *HOME_STATS]
-    standings = raw[columns].drop_duplicates().rename(columns=HOME_STATS)
-    standings["team"] = standings["HomeTeam"].map(standardize_club)
-    standings["season"] = season_from_code(standings["Season"])
-    for column in HOME_STATS.values():
-        standings[column] = pd.to_numeric(standings[column], errors="coerce")
-    standings = standings.drop(columns=["Season", "HomeTeam"])
+    columns = ["season", "team", *HOME_STATS.values()]
+    standings = pd.read_csv(
+        path,
+        usecols=columns,
+        dtype={"season": "string"},
+    )
+    standings["team"] = standings["team"].map(standardize_club)
+
+    if standings.duplicated(["season", "team"]).any():
+        raise ValueError("The cleaned standings must have one row per club-season.")
+
     return standings.sort_values(["season", "position"]).reset_index(drop=True)
 
 
@@ -189,7 +192,7 @@ def report(dataset: pd.DataFrame, unmatched: pd.DataFrame) -> None:
 
 def main():
     standings = load_standings(TOTALS_FILE)
-    windows = load_season_windows(TOTALS_FILE)
+    windows = load_season_windows(RAW_TOTALS_FILE) # use raw to match dates
     match_teams = load_match_team_seasons(MATCHES_FILE)
     managers = load_managers(MANAGERS_FILE)
 
