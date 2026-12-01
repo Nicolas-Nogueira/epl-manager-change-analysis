@@ -1,15 +1,5 @@
-"""
-Collect and clean Premier League match data (Dataset 1) using soccerdata's FBref reader.
+#Collect and clean Premier League match data (Dataset 1) using soccerdata's FBref reader.
 
-Outputs
--------
-data/raw/EPL_Match_Data_2000_2026.csv   raw schedule pulled from FBref via soccerdata
-data/processed/epl_matches_clean.csv    cleaned, one row per match
-
-Run from the project root:
-    python src/clean_match_data.py            # download via soccerdata (cached)
-    python src/clean_match_data.py --offline  # rebuild from the saved raw csv
-"""
 import argparse
 import re
 

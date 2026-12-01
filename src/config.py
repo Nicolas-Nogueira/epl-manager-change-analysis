@@ -1,4 +1,4 @@
-"""Shared paths and constants for the project."""
+#Shared paths and constants for the project.
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -29,8 +29,11 @@ CLUB_ALIASES = {
     "Leicester": "Leicester City",
     "Norwich": "Norwich City",
     "Sheffield Utd": "Sheffield United",
+    "Sheffield": "Sheffield United",
     "Nott'ham Forest": "Nottingham Forest",
     "Nottm Forest": "Nottingham Forest",
+    "Nottingham": "Nottingham Forest",
+    "Luton": "Luton Town",
     "Cardiff": "Cardiff City",
     "Swansea": "Swansea City",
     "Hull": "Hull City",
