@@ -1,0 +1,521 @@
+season,team,points,goal_difference,relegated
+2000-01,Manchester United,80,48,0
+2000-01,Arsenal,70,25,0
+2000-01,Liverpool,69,32,0
+2000-01,Leeds United,68,21,0
+2000-01,Ipswich Town,66,15,0
+2000-01,Chelsea,61,23,0
+2000-01,Sunderland,57,5,0
+2000-01,Aston Villa,54,3,0
+2000-01,Charlton Athletic,52,-7,0
+2000-01,Southampton,52,-8,0
+2000-01,Newcastle United,51,-6,0
+2000-01,Tottenham Hotspur,49,-7,0
+2000-01,Leicester City,48,-12,0
+2000-01,Middlesbrough,42,0,0
+2000-01,West Ham United,42,-5,0
+2000-01,Everton,42,-14,0
+2000-01,Derby County,42,-22,0
+2000-01,Manchester City,34,-24,1
+2000-01,Coventry City,34,-27,1
+2000-01,Bradford City,26,-40,1
+2001-02,Arsenal,87,43,0
+2001-02,Liverpool,80,37,0
+2001-02,Manchester United,77,42,0
+2001-02,Newcastle United,71,22,0
+2001-02,Leeds United,66,16,0
+2001-02,Chelsea,64,28,0
+2001-02,West Ham United,53,-9,0
+2001-02,Aston Villa,50,-1,0
+2001-02,Tottenham Hotspur,50,-4,0
+2001-02,Blackburn Rovers,46,4,0
+2001-02,Southampton,45,-8,0
+2001-02,Middlesbrough,45,-12,0
+2001-02,Fulham,44,-8,0
+2001-02,Charlton Athletic,44,-11,0
+2001-02,Everton,43,-12,0
+2001-02,Bolton Wanderers,40,-18,0
+2001-02,Sunderland,40,-22,0
+2001-02,Ipswich Town,36,-23,1
+2001-02,Derby County,30,-30,1
+2001-02,Leicester City,28,-34,1
+2002-03,Manchester United,83,40,0
+2002-03,Arsenal,78,43,0
+2002-03,Newcastle United,69,15,0
+2002-03,Chelsea,67,30,0
+2002-03,Liverpool,64,20,0
+2002-03,Blackburn Rovers,60,9,0
+2002-03,Everton,59,-1,0
+2002-03,Southampton,52,-3,0
+2002-03,Manchester City,51,-7,0
+2002-03,Tottenham Hotspur,50,-11,0
+2002-03,Middlesbrough,49,4,0
+2002-03,Charlton Athletic,49,-11,0
+2002-03,Birmingham City,48,-8,0
+2002-03,Fulham,48,-9,0
+2002-03,Leeds United,47,1,0
+2002-03,Aston Villa,45,-5,0
+2002-03,Bolton Wanderers,44,-17,0
+2002-03,West Ham United,42,-17,1
+2002-03,West Bromwich Albion,26,-36,1
+2002-03,Sunderland,19,-44,1
+2003-04,Arsenal,90,47,0
+2003-04,Chelsea,79,37,0
+2003-04,Manchester United,75,29,0
+2003-04,Liverpool,60,18,0
+2003-04,Newcastle United,56,12,0
+2003-04,Aston Villa,56,4,0
+2003-04,Charlton Athletic,53,0,0
+2003-04,Bolton Wanderers,53,-8,0
+2003-04,Fulham,52,6,0
+2003-04,Birmingham City,50,6,0
+2003-04,Middlesbrough,48,-8,0
+2003-04,Southampton,47,-1,0
+2003-04,Portsmouth,45,-7,0
+2003-04,Tottenham Hotspur,45,-10,0
+2003-04,Blackburn Rovers,44,-8,0
+2003-04,Manchester City,41,1,0
+2003-04,Everton,39,-12,0
+2003-04,Leicester City,33,-17,1
+2003-04,Leeds United,33,-39,1
+2003-04,Wolverhampton Wanderers,33,-39,1
+2004-05,Chelsea,95,57,0
+2004-05,Arsenal,83,51,0
+2004-05,Manchester United,77,32,0
+2004-05,Everton,61,-1,0
+2004-05,Liverpool,58,11,0
+2004-05,Bolton Wanderers,58,5,0
+2004-05,Middlesbrough,55,7,0
+2004-05,Manchester City,52,8,0
+2004-05,Tottenham Hotspur,52,6,0
+2004-05,Aston Villa,47,-7,0
+2004-05,Charlton Athletic,46,-16,0
+2004-05,Birmingham City,45,-6,0
+2004-05,Fulham,44,-8,0
+2004-05,Newcastle United,44,-10,0
+2004-05,Blackburn Rovers,42,-11,0
+2004-05,Portsmouth,39,-16,0
+2004-05,West Bromwich Albion,34,-25,0
+2004-05,Crystal Palace,33,-21,1
+2004-05,Norwich City,33,-35,1
+2004-05,Southampton,32,-21,1
+2005-06,Chelsea,91,50,0
+2005-06,Manchester United,83,38,0
+2005-06,Liverpool,82,32,0
+2005-06,Arsenal,67,37,0
+2005-06,Tottenham Hotspur,65,15,0
+2005-06,Blackburn Rovers,63,9,0
+2005-06,Newcastle United,58,5,0
+2005-06,Bolton Wanderers,56,8,0
+2005-06,West Ham United,55,-3,0
+2005-06,Wigan Athletic,51,-7,0
+2005-06,Everton,50,-15,0
+2005-06,Fulham,48,-10,0
+2005-06,Charlton Athletic,47,-14,0
+2005-06,Middlesbrough,45,-10,0
+2005-06,Manchester City,43,-5,0
+2005-06,Aston Villa,42,-13,0
+2005-06,Portsmouth,38,-25,0
+2005-06,Birmingham City,34,-22,1
+2005-06,West Bromwich Albion,30,-27,1
+2005-06,Sunderland,15,-43,1
+2006-07,Manchester United,89,56,0
+2006-07,Chelsea,83,40,0
+2006-07,Liverpool,68,30,0
+2006-07,Arsenal,68,28,0
+2006-07,Tottenham Hotspur,60,3,0
+2006-07,Everton,58,16,0
+2006-07,Bolton Wanderers,56,-5,0
+2006-07,Reading,55,5,0
+2006-07,Portsmouth,54,3,0
+2006-07,Blackburn Rovers,52,-2,0
+2006-07,Aston Villa,50,2,0
+2006-07,Middlesbrough,46,-5,0
+2006-07,Newcastle United,43,-9,0
+2006-07,Manchester City,42,-15,0
+2006-07,West Ham United,41,-24,0
+2006-07,Fulham,39,-22,0
+2006-07,Wigan Athletic,38,-22,0
+2006-07,Sheffield United,38,-23,1
+2006-07,Charlton Athletic,34,-26,1
+2006-07,Watford,28,-30,1
+2007-08,Manchester United,87,58,0
+2007-08,Chelsea,85,39,0
+2007-08,Arsenal,83,43,0
+2007-08,Liverpool,76,39,0
+2007-08,Everton,65,22,0
+2007-08,Aston Villa,60,20,0
+2007-08,Blackburn Rovers,58,2,0
+2007-08,Portsmouth,57,8,0
+2007-08,Manchester City,55,-8,0
+2007-08,West Ham United,49,-8,0
+2007-08,Tottenham Hotspur,46,5,0
+2007-08,Newcastle United,43,-20,0
+2007-08,Middlesbrough,42,-10,0
+2007-08,Wigan Athletic,40,-17,0
+2007-08,Sunderland,39,-23,0
+2007-08,Bolton Wanderers,37,-28,0
+2007-08,Fulham,36,-22,0
+2007-08,Reading,36,-25,1
+2007-08,Birmingham City,35,-16,1
+2007-08,Derby County,11,-69,1
+2008-09,Manchester United,90,44,0
+2008-09,Liverpool,86,50,0
+2008-09,Chelsea,83,44,0
+2008-09,Arsenal,72,31,0
+2008-09,Everton,63,18,0
+2008-09,Aston Villa,62,6,0
+2008-09,Fulham,53,5,0
+2008-09,Tottenham Hotspur,51,0,0
+2008-09,West Ham United,51,-3,0
+2008-09,Manchester City,50,8,0
+2008-09,Wigan Athletic,45,-11,0
+2008-09,Stoke City,45,-17,0
+2008-09,Bolton Wanderers,41,-12,0
+2008-09,Portsmouth,41,-19,0
+2008-09,Blackburn Rovers,41,-20,0
+2008-09,Sunderland,36,-20,0
+2008-09,Hull City,35,-25,0
+2008-09,Newcastle United,34,-19,1
+2008-09,Middlesbrough,32,-29,1
+2008-09,West Bromwich Albion,32,-31,1
+2009-10,Chelsea,86,71,0
+2009-10,Manchester United,85,58,0
+2009-10,Arsenal,75,42,0
+2009-10,Tottenham Hotspur,70,26,0
+2009-10,Manchester City,67,28,0
+2009-10,Aston Villa,64,13,0
+2009-10,Liverpool,63,26,0
+2009-10,Everton,61,11,0
+2009-10,Birmingham City,50,-9,0
+2009-10,Blackburn Rovers,50,-14,0
+2009-10,Stoke City,47,-14,0
+2009-10,Fulham,46,-7,0
+2009-10,Sunderland,44,-8,0
+2009-10,Bolton Wanderers,39,-25,0
+2009-10,Wolverhampton Wanderers,38,-24,0
+2009-10,Wigan Athletic,36,-42,0
+2009-10,West Ham United,35,-19,0
+2009-10,Burnley,30,-40,1
+2009-10,Hull City,30,-41,1
+2009-10,Portsmouth,19,-32,1
+2010-11,Manchester United,80,41,0
+2010-11,Chelsea,71,36,0
+2010-11,Manchester City,71,27,0
+2010-11,Arsenal,68,29,0
+2010-11,Tottenham Hotspur,62,9,0
+2010-11,Liverpool,58,15,0
+2010-11,Everton,54,6,0
+2010-11,Fulham,49,6,0
+2010-11,Aston Villa,48,-11,0
+2010-11,Sunderland,47,-11,0
+2010-11,West Bromwich Albion,47,-15,0
+2010-11,Newcastle United,46,-1,0
+2010-11,Stoke City,46,-2,0
+2010-11,Bolton Wanderers,46,-4,0
+2010-11,Blackburn Rovers,43,-13,0
+2010-11,Wigan Athletic,42,-21,0
+2010-11,Wolverhampton Wanderers,40,-20,0
+2010-11,Birmingham City,39,-21,1
+2010-11,Blackpool,39,-23,1
+2010-11,West Ham United,33,-27,1
+2011-12,Manchester City,89,64,0
+2011-12,Manchester United,89,56,0
+2011-12,Arsenal,70,25,0
+2011-12,Tottenham Hotspur,69,25,0
+2011-12,Newcastle United,65,5,0
+2011-12,Chelsea,64,19,0
+2011-12,Everton,56,10,0
+2011-12,Liverpool,52,7,0
+2011-12,Fulham,52,-3,0
+2011-12,West Bromwich Albion,47,-7,0
+2011-12,Swansea City,47,-7,0
+2011-12,Norwich City,47,-14,0
+2011-12,Sunderland,45,-1,0
+2011-12,Stoke City,45,-17,0
+2011-12,Wigan Athletic,43,-20,0
+2011-12,Aston Villa,38,-16,0
+2011-12,Queens Park Rangers,37,-23,0
+2011-12,Bolton Wanderers,36,-31,1
+2011-12,Blackburn Rovers,31,-30,1
+2011-12,Wolverhampton Wanderers,25,-42,1
+2012-13,Manchester United,89,43,0
+2012-13,Manchester City,78,32,0
+2012-13,Chelsea,75,36,0
+2012-13,Arsenal,73,35,0
+2012-13,Tottenham Hotspur,72,20,0
+2012-13,Everton,63,15,0
+2012-13,Liverpool,61,28,0
+2012-13,West Bromwich Albion,49,-4,0
+2012-13,Swansea City,46,-4,0
+2012-13,West Ham United,46,-8,0
+2012-13,Norwich City,44,-17,0
+2012-13,Fulham,43,-10,0
+2012-13,Stoke City,42,-11,0
+2012-13,Southampton,41,-11,0
+2012-13,Aston Villa,41,-22,0
+2012-13,Newcastle United,41,-23,0
+2012-13,Sunderland,39,-13,0
+2012-13,Wigan Athletic,36,-26,1
+2012-13,Reading,28,-30,1
+2012-13,Queens Park Rangers,25,-30,1
+2013-14,Manchester City,86,65,0
+2013-14,Liverpool,84,51,0
+2013-14,Chelsea,82,44,0
+2013-14,Arsenal,79,27,0
+2013-14,Everton,72,22,0
+2013-14,Tottenham Hotspur,69,4,0
+2013-14,Manchester United,64,21,0
+2013-14,Southampton,56,8,0
+2013-14,Stoke City,50,-7,0
+2013-14,Newcastle United,49,-16,0
+2013-14,Crystal Palace,45,-15,0
+2013-14,Swansea City,42,0,0
+2013-14,West Ham United,40,-11,0
+2013-14,Sunderland,38,-19,0
+2013-14,Aston Villa,38,-22,0
+2013-14,Hull City,37,-15,0
+2013-14,West Bromwich Albion,36,-16,0
+2013-14,Norwich City,33,-34,1
+2013-14,Fulham,32,-45,1
+2013-14,Cardiff City,30,-42,1
+2014-15,Chelsea,87,41,0
+2014-15,Manchester City,79,45,0
+2014-15,Arsenal,75,35,0
+2014-15,Manchester United,70,25,0
+2014-15,Tottenham Hotspur,64,5,0
+2014-15,Liverpool,62,4,0
+2014-15,Southampton,60,21,0
+2014-15,Swansea City,56,-3,0
+2014-15,Stoke City,54,3,0
+2014-15,Crystal Palace,48,-4,0
+2014-15,Everton,47,-2,0
+2014-15,West Ham United,47,-3,0
+2014-15,West Bromwich Albion,44,-13,0
+2014-15,Leicester City,41,-9,0
+2014-15,Newcastle United,39,-23,0
+2014-15,Sunderland,38,-22,0
+2014-15,Aston Villa,38,-26,0
+2014-15,Hull City,35,-18,1
+2014-15,Burnley,33,-25,1
+2014-15,Queens Park Rangers,30,-31,1
+2015-16,Leicester City,81,32,0
+2015-16,Arsenal,71,29,0
+2015-16,Tottenham Hotspur,70,34,0
+2015-16,Manchester City,66,30,0
+2015-16,Manchester United,66,14,0
+2015-16,Southampton,63,18,0
+2015-16,West Ham United,62,14,0
+2015-16,Liverpool,60,13,0
+2015-16,Stoke City,51,-14,0
+2015-16,Chelsea,50,6,0
+2015-16,Everton,47,4,0
+2015-16,Swansea City,47,-10,0
+2015-16,Watford,45,-10,0
+2015-16,West Bromwich Albion,43,-14,0
+2015-16,Crystal Palace,42,-12,0
+2015-16,Bournemouth,42,-22,0
+2015-16,Sunderland,39,-14,0
+2015-16,Newcastle United,37,-21,1
+2015-16,Norwich City,34,-28,1
+2015-16,Aston Villa,17,-49,1
+2016-17,Chelsea,93,52,0
+2016-17,Tottenham Hotspur,86,60,0
+2016-17,Manchester City,78,41,0
+2016-17,Liverpool,76,36,0
+2016-17,Arsenal,75,33,0
+2016-17,Manchester United,69,25,0
+2016-17,Everton,61,18,0
+2016-17,Southampton,46,-7,0
+2016-17,Bournemouth,46,-12,0
+2016-17,West Bromwich Albion,45,-8,0
+2016-17,West Ham United,45,-17,0
+2016-17,Leicester City,44,-15,0
+2016-17,Stoke City,44,-15,0
+2016-17,Crystal Palace,41,-13,0
+2016-17,Swansea City,41,-25,0
+2016-17,Burnley,40,-16,0
+2016-17,Watford,40,-28,0
+2016-17,Hull City,34,-43,1
+2016-17,Middlesbrough,28,-26,1
+2016-17,Sunderland,24,-40,1
+2017-18,Manchester City,100,79,0
+2017-18,Manchester United,81,40,0
+2017-18,Tottenham Hotspur,77,38,0
+2017-18,Liverpool,75,46,0
+2017-18,Chelsea,70,24,0
+2017-18,Arsenal,63,23,0
+2017-18,Burnley,54,-3,0
+2017-18,Everton,49,-14,0
+2017-18,Leicester City,47,-4,0
+2017-18,Newcastle United,44,-8,0
+2017-18,Crystal Palace,44,-10,0
+2017-18,Bournemouth,44,-16,0
+2017-18,West Ham United,42,-20,0
+2017-18,Watford,41,-20,0
+2017-18,Brighton & Hove Albion,40,-20,0
+2017-18,Huddersfield Town,37,-30,0
+2017-18,Southampton,36,-19,0
+2017-18,Swansea City,33,-28,1
+2017-18,Stoke City,33,-33,1
+2017-18,West Bromwich Albion,31,-25,1
+2018-19,Manchester City,98,72,0
+2018-19,Liverpool,97,67,0
+2018-19,Chelsea,72,24,0
+2018-19,Tottenham Hotspur,71,28,0
+2018-19,Arsenal,70,22,0
+2018-19,Manchester United,66,11,0
+2018-19,Wolverhampton Wanderers,57,1,0
+2018-19,Everton,54,8,0
+2018-19,Leicester City,52,3,0
+2018-19,West Ham United,52,-3,0
+2018-19,Watford,50,-7,0
+2018-19,Crystal Palace,49,-2,0
+2018-19,Newcastle United,45,-6,0
+2018-19,Bournemouth,45,-14,0
+2018-19,Burnley,40,-23,0
+2018-19,Southampton,39,-20,0
+2018-19,Brighton & Hove Albion,36,-25,0
+2018-19,Cardiff City,34,-35,1
+2018-19,Fulham,26,-47,1
+2018-19,Huddersfield Town,16,-54,1
+2019-20,Liverpool,99,52,0
+2019-20,Manchester City,81,67,0
+2019-20,Manchester United,66,30,0
+2019-20,Chelsea,66,15,0
+2019-20,Leicester City,62,26,0
+2019-20,Tottenham Hotspur,59,14,0
+2019-20,Wolverhampton Wanderers,59,11,0
+2019-20,Arsenal,56,8,0
+2019-20,Sheffield United,54,0,0
+2019-20,Burnley,54,-7,0
+2019-20,Southampton,52,-9,0
+2019-20,Everton,49,-12,0
+2019-20,Newcastle United,44,-20,0
+2019-20,Crystal Palace,43,-19,0
+2019-20,Brighton & Hove Albion,41,-15,0
+2019-20,West Ham United,39,-13,0
+2019-20,Aston Villa,35,-26,0
+2019-20,Bournemouth,34,-25,1
+2019-20,Watford,34,-28,1
+2019-20,Norwich City,21,-49,1
+2020-21,Manchester City,86,51,0
+2020-21,Manchester United,74,29,0
+2020-21,Liverpool,69,26,0
+2020-21,Chelsea,67,22,0
+2020-21,Leicester City,66,18,0
+2020-21,West Ham United,65,15,0
+2020-21,Tottenham Hotspur,62,23,0
+2020-21,Arsenal,61,16,0
+2020-21,Leeds United,59,8,0
+2020-21,Everton,59,-1,0
+2020-21,Aston Villa,55,9,0
+2020-21,Newcastle United,45,-16,0
+2020-21,Wolverhampton Wanderers,45,-16,0
+2020-21,Crystal Palace,44,-25,0
+2020-21,Southampton,43,-21,0
+2020-21,Brighton & Hove Albion,41,-6,0
+2020-21,Burnley,39,-22,0
+2020-21,Fulham,28,-26,1
+2020-21,West Bromwich Albion,26,-41,1
+2020-21,Sheffield United,23,-43,1
+2021-22,Manchester City,93,73,0
+2021-22,Liverpool,92,68,0
+2021-22,Chelsea,74,43,0
+2021-22,Tottenham Hotspur,71,29,0
+2021-22,Arsenal,69,13,0
+2021-22,Manchester United,58,0,0
+2021-22,West Ham United,56,9,0
+2021-22,Leicester City,52,3,0
+2021-22,Brighton & Hove Albion,51,-2,0
+2021-22,Wolverhampton Wanderers,51,-5,0
+2021-22,Newcastle United,49,-18,0
+2021-22,Crystal Palace,48,4,0
+2021-22,Brentford,46,-8,0
+2021-22,Aston Villa,45,-2,0
+2021-22,Southampton,40,-24,0
+2021-22,Everton,39,-23,0
+2021-22,Leeds United,38,-37,0
+2021-22,Burnley,35,-19,1
+2021-22,Watford,23,-43,1
+2021-22,Norwich City,22,-61,1
+2022-23,Manchester City,89,61,0
+2022-23,Arsenal,84,45,0
+2022-23,Manchester United,75,15,0
+2022-23,Newcastle United,71,35,0
+2022-23,Liverpool,67,28,0
+2022-23,Brighton & Hove Albion,62,19,0
+2022-23,Aston Villa,61,5,0
+2022-23,Tottenham Hotspur,60,7,0
+2022-23,Brentford,59,12,0
+2022-23,Fulham,52,2,0
+2022-23,Crystal Palace,45,-9,0
+2022-23,Chelsea,44,-9,0
+2022-23,Wolverhampton Wanderers,41,-27,0
+2022-23,West Ham United,40,-13,0
+2022-23,Bournemouth,39,-34,0
+2022-23,Nottingham Forest,38,-30,0
+2022-23,Everton,36,-23,0
+2022-23,Leicester City,34,-17,1
+2022-23,Leeds United,31,-30,1
+2022-23,Southampton,25,-37,1
+2023-24,Manchester City,91,62,0
+2023-24,Arsenal,89,62,0
+2023-24,Liverpool,82,45,0
+2023-24,Aston Villa,68,15,0
+2023-24,Tottenham Hotspur,66,13,0
+2023-24,Chelsea,63,14,0
+2023-24,Newcastle United,60,23,0
+2023-24,Manchester United,60,-1,0
+2023-24,West Ham United,52,-14,0
+2023-24,Crystal Palace,49,-1,0
+2023-24,Brighton & Hove Albion,48,-7,0
+2023-24,Bournemouth,48,-13,0
+2023-24,Fulham,47,-6,0
+2023-24,Wolverhampton Wanderers,46,-15,0
+2023-24,Everton,40,-11,0
+2023-24,Brentford,39,-9,0
+2023-24,Nottingham Forest,36,-18,0
+2023-24,Luton Town,26,-33,1
+2023-24,Burnley,24,-37,1
+2023-24,Sheffield United,16,-69,1
+2024-25,Liverpool,84,45,0
+2024-25,Arsenal,74,35,0
+2024-25,Manchester City,71,28,0
+2024-25,Chelsea,69,21,0
+2024-25,Newcastle United,66,21,0
+2024-25,Aston Villa,66,7,0
+2024-25,Nottingham Forest,65,12,0
+2024-25,Brighton & Hove Albion,61,7,0
+2024-25,Bournemouth,56,12,0
+2024-25,Brentford,56,9,0
+2024-25,Fulham,54,0,0
+2024-25,Crystal Palace,53,0,0
+2024-25,Everton,48,-2,0
+2024-25,West Ham United,43,-16,0
+2024-25,Manchester United,42,-10,0
+2024-25,Wolverhampton Wanderers,42,-15,0
+2024-25,Tottenham Hotspur,38,-1,0
+2024-25,Leicester City,25,-47,1
+2024-25,Ipswich Town,22,-46,1
+2024-25,Southampton,12,-60,1
+2025-26,Arsenal,85,44,0
+2025-26,Manchester City,78,42,0
+2025-26,Manchester United,71,19,0
+2025-26,Aston Villa,65,7,0
+2025-26,Liverpool,60,10,0
+2025-26,Bournemouth,57,4,0
+2025-26,Sunderland,54,-6,0
+2025-26,Brighton & Hove Albion,53,6,0
+2025-26,Brentford,53,3,0
+2025-26,Chelsea,52,6,0
+2025-26,Fulham,52,-4,0
+2025-26,Newcastle United,49,-2,0
+2025-26,Everton,49,-3,0
+2025-26,Leeds United,47,-7,0
+2025-26,Crystal Palace,45,-10,0
+2025-26,Nottingham Forest,44,-3,0
+2025-26,Tottenham Hotspur,41,-9,0
+2025-26,West Ham United,39,-19,1
+2025-26,Burnley,22,-37,1
+2025-26,Wolverhampton Wanderers,20,-41,1
