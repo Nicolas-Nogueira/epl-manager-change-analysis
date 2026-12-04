@@ -1,0 +1,10 @@
+pandas
+numpy
+scikit-learn
+matplotlib
+seaborn
+jupyter
+# Only needed to re-collect the raw data (not needed to reproduce the results):
+requests
+beautifulsoup4
+soccerdata
